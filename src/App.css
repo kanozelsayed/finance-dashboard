@@ -1,38 +1,212 @@
-.App {
+:root {
+  --bg: #0f1724;
+  --card: #1e1e1e;
+  --muted: #9aa6b2;
+  --accent: #00ff99;
+}
+
+body {
+  margin: 0;
+  font-family: "Poppins", Arial, sans-serif;
+  background: linear-gradient(180deg, #071021 0%, #0f1724 100%);
+  color: #e6eef6;
+}
+
+/* App container */
+.app {
+  background-color: #121212;
+  color: white;
+  min-height: 100vh;
+  padding: 24px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  color: white;
+  margin-bottom: 20px;
+}
+
+.header h1 {
+  text-align: center;
+  color: var(--accent);
+  font-size: 24px;
+  margin: 0;
+}
+
+.symbol-input {
+  margin-top: 10px;
+  padding: 10px 15px;
+  border-radius: 8px;
+  border: none;
+  width: 220px;
+  font-size: 16px;
+  outline: none;
+  background-color: #1e1e1e;
+  color: #fff;
+  border: 1px solid #333;
+  transition: all 0.3s ease;
+}
+
+.symbol-input:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 5px rgba(0, 255, 153, 0.5);
+}
+
+/* Dropdown style */
+.symbol-dropdown {
+  padding: 10px 15px;
+  margin-right: 10px;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 500;
+  background-color: #1e1e1e;
+  color: #fff;
+  border: 1px solid #444;
+  outline: none;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.symbol-dropdown:hover {
+  background-color: #292929;
+  border-color: #666;
+}
+
+.symbol-dropdown:focus {
+  border-color: #00c896;
+  box-shadow: 0 0 5px rgba(0, 200, 150, 0.5);
+}
+
+.symbol-dropdown option {
+  background-color: #1e1e1e;
+  color: #fff;
+  font-size: 15px;
+}
+
+/* Layout */
+.main {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.left, .right {
+  flex: 1;
+  background: var(--card);
+  padding: 20px;
+  border-radius: 12px;
+}
+
+/* News section */
+.news-grid {
+  display: grid;
+  gap: 10px;
+}
+
+.news-card {
+  display: flex;
+  gap: 10px;
+  background: rgba(255, 255, 255, 0.03);
+  padding: 10px;
+  border-radius: 10px;
+  text-decoration: none;
+  color: inherit;
+  transition: all 0.25s ease;
+  cursor: pointer;
+}
+
+.news-card:hover {
+  background: rgba(255, 255, 255, 0.1);
+  transform: translateY(-2px);
+}
+
+.news-card img {
+  width: 80px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.news-card h4 {
+  margin: 0 0 6px 0;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.news-card .source {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+/* Crypto section */
+.crypto-section {
+  margin-top: 40px;
   text-align: center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.crypto-table {
+  width: 90%;
+  margin: 0 auto;
+  border-collapse: collapse;
+  background: #1e1e1e;
+  border-radius: 10px;
+  overflow: hidden;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.crypto-table th,
+.crypto-table td {
+  border: 1px solid #333;
+  padding: 10px 15px;
+  text-align: center;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+.crypto-table th {
+  background-color: var(--accent);
+  color: black;
 }
 
-.App-link {
-  color: #61dafb;
+.crypto-table tr:nth-child(even) {
+  background-color: #2a2a2a;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+/* Country list table */
+.country-list {
+  margin-top: 40px;
+  background: var(--card);
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.country-list h2 {
+  color: var(--accent);
+  margin-bottom: 16px;
+  text-align: center;
+}
+
+.country-list table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.country-list th,
+.country-list td {
+  border: 1px solid #333;
+  padding: 10px;
+  text-align: center;
+}
+
+.country-list th {
+  background: var(--accent);
+  color: #000;
+}
+
+.country-list tr:nth-child(even) {
+  background: rgba(255, 255, 255, 0.05);
 }

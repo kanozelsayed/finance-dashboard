@@ -1,0 +1,23 @@
+.stock-card {
+  background-color: #1e1e2f;
+  color: white;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.3);
+  text-align: left;
+}
+
+.stock-card h2 {
+  margin-top: 0;
+  color: #4fd1c5;
+}
+
+.stock-card p {
+  margin: 8px 0;
+  font-size: 1rem;
+}
+
+.loading {
+  text-align: center;
+  color: gray;
+}

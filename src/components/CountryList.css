@@ -1,0 +1,38 @@
+.country-list {
+  padding: 20px;
+  text-align: center;
+  color: #fff;
+}
+
+.country-list h2 {
+  margin-bottom: 20px;
+}
+
+.country-list table {
+  width: 90%;
+  margin: 0 auto;
+  border-collapse: collapse;
+  background-color: rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.country-list th,
+.country-list td {
+  padding: 12px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.country-list tr:hover {
+  background-color: rgba(255, 255, 255, 0.15);
+  cursor: pointer;
+}
+th {
+  cursor: pointer;
+  user-select: none;
+  transition: background 0.2s ease;
+}
+
+th:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
